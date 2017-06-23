@@ -1,2 +1,2 @@
 # **Introduction**
-GupShup is the smart messaging platform that handles one message per minute and that also is still to test. Our Srum Master is not focusing on integration, so we are still on sprint 1 integration. He has become lazy always gives excuse for his laziness.
+GupShup is the smart messaging platform.
