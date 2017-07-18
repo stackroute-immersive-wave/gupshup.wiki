@@ -16,6 +16,14 @@ Any User can join in any circle. No restriction for join in circle. After join i
 
 User in circle can leave from circle.
 
+## 4.**Edit Circle**
+
+User who create the circle can update/edit the circle details.
+
+## 5.**Delete Circle**
+
+User who create the circle can delete the circle.
+
 ## How to create a circle?
                  * Registered user can create a circle
                  * Click on "+" button
@@ -25,8 +33,18 @@ User in circle can leave from circle.
 
 ## How to join in circle?
                  * Click on circle name
-                 * Click join button
+                 * Click join
 
 ## How to leave from circle?
                  * Click on circle name 
                  * Click on leave circle
+
+## How to edit the circle details?
+                 * Click on circle name 
+                 * Click on edit circle 
+                 * Edit the circle details 
+                 * Click on submit
+
+## How to delete the circle?
+                 * Click on circle name 
+                 * Click on delete circle
