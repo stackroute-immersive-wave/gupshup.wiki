@@ -1,0 +1,3 @@
+# **About the Product**
+
+Gupshup is a collaboration platform based on W3C [Activity stream 2.0](https://www.w3.org/TR/activitystreams-core/). Here if we interested in any community we can follow that and can join into that community. It is similar to whatsApp and Facebook.  We hereby overcoming the limitations of minimal whatsApp group members. And also in facebook they are accessing gmail but here we have our own database.
