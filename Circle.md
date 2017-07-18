@@ -27,26 +27,26 @@ User who create the circle can update/edit the circle details.
 User who create the circle can delete the circle.
 
 ## How to create a circle?
-                 * Registered user can create a circle
-                 * Click on "+" button
-                 * Fill the form
-                 * Click on submit     
-                 * Circle is created 
+* Registered user can create a circle
+* Click on "+" button
+* Fill the form
+* Click on submit     
+* Circle is created 
 
 ## How to join in circle?
-                 * Click on circle name
-                 * Click join
+* Click on circle name
+* Click join
 
 ## How to leave from circle?
-                 * Click on circle name 
-                 * Click on leave circle
+* Click on circle name 
+* Click on leave circle
 
 ## How to edit the circle details?
-                 * Click on circle name 
-                 * Click on edit circle 
-                 * Edit the circle details 
-                 * Click on submit
+* Click on circle name 
+* Click on edit circle 
+* Edit the circle details 
+* Click on submit
 
 ## How to delete the circle?
-                 * Click on circle name 
-                 * Click on delete circle
+* Click on circle name 
+* Click on delete circle
