@@ -1,4 +1,4 @@
-Registration:
+## Registration:
 * Go to Gupshup account.
 * Click to choose a SignUp link.
 * Fill out the required information.
