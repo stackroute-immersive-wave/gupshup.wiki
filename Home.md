@@ -5,4 +5,4 @@ To create a community and invite other people to have a discussion on any topic.
 
 # **About the Product**
 
-Gupshup is a colaboration platform based on W3C Activity Stream 2.0
+Gupshup is a collaboration platform based on W3C Activity Stream 2.0 .
