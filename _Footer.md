@@ -1,0 +1,1 @@
+Circle can be created by registered user and user can join/ leave from circle
