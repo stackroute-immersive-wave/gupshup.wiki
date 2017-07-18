@@ -4,7 +4,7 @@ Registered user can create the circle. User can join/leave the circle.
 # **Objective**
 Million of user are in circle. User can send a messages in a circle. Circle can edit/delete by user who create a circle.
 
-## About circle
+# About circle
 
 ## 1.**Create Circle**
 
